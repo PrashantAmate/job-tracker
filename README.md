@@ -37,7 +37,14 @@ No pagination, password reset or login rate limiting. The token is kept in sessi
 
 ## Screenshots
 Add your screenshots here.
+### All applications
+![All applications](dashboard.jpg)
 
+### Applied filter
+![Applied filter](applied-filter.jpg)
+
+### Rejected filter
+![Rejected filter](rejected-filter.jpg)
 ## AI development experience
 Built with help from Claude (Anthropic).
 
